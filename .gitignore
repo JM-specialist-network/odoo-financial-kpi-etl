@@ -1,0 +1,24 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Variables de entorno y credenciales
+.env
+
+# Archivos generados por el script
+output/
+
+# Notas personales locales
+GUIA_LOCAL.md
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editores y Sistema Operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
